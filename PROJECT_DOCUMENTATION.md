@@ -12,6 +12,7 @@
 | **Student Name** | Kerolos Adel Melad Yassa |
 | **Student ID** | 247981 |
 | **Architecture** | NestJS Modular Monolith (4-Layer Clean Architecture + EventEmitter2) • Next.js App Router • MongoDB 7 |
+| **GitHub Repository** | https://github.com/Kerolos247/ChatLive |
 | **Live Demo Video** | https://drive.google.com/file/d/1KIQmhNscTHfh5NogHODmTqf80HXjbpfb/view?usp=drive_link |
 
 ---
@@ -62,6 +63,11 @@ This project implements a full-stack real-time messaging and live analytics plat
 - **Docker Desktop** (for local MongoDB 7)
 
 ### Step-by-Step Local Run Instructions
+0. **Clone the Repository** ([https://github.com/Kerolos247/ChatLive](https://github.com/Kerolos247/ChatLive)):
+   ```bash
+   git clone https://github.com/Kerolos247/ChatLive.git
+   cd ChatLive
+   ```
 1. **Start MongoDB (`mongo:7`) via Docker Compose**:
    ```bash
    docker compose up -d
